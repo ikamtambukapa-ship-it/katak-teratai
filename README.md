@@ -4,7 +4,7 @@
 
 A small 3D arcade game for the browser. Hold to charge your jump, release to leap to the next lily pad, and keep moving: every pad you stand on slowly sinks. Land in the center for a PERFECT bonus and snap up dragonflies mid-air.
 
-▶️ **Play:** https://YOUR-ACCOUNT.github.io/lily-pad-hop/
+▶️ **Play:** https://ikamtambukapa-ship-it.github.io/katak-teratai/
 
 Made for the **Meshy Z-Axis Awards, Gaming track**.
 
